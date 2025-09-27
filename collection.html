@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nostra</title>
+    <!---Google Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <!--My Css-->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!--Navbar-->
+    <nav class="navbar">
+        <h1>Nostra</h1>
+
+         <div class="navbar-links">
+            <p class="navbar-link"><a href="index.html">Home</a></p>
+            <p class="navbar-link"><a href="collection.html">Collections</a></p>
+            <p class="navbar-link"><a href="contact.html">Contact</a></p>
+
+        </div>
+        <div class="navbar-menu-toggle" onclick=showNavbar()>
+            
+            <i class="fa-solid fa-bars"></i>
+        </div>
+        <!--side navbar-->
+        <div class="side-navbar" onclick="closeNavbar()" >
+            
+            <p style="text-align: right;"><i class="fa-solid fa-xmark"></i></p>
+
+
+            <div class=" side-navbar-links ">
+                <p class="side-navbar-link"><a href="index.html">Home</a></p>
+                <p class="side-navbar-link"><a href="collection.html">Collections</a></p>
+                <p class="side-navbar-link"><a href="contact.html">Contact</a></p>
+
+            </div>
+        </div>
+    </nav>
+    <!--product-->
+    <div class="product-section">
+        <from class="product-search">
+            <input type="text" id="search" placeholder="search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </from>
+    </div>
+        <div class="products" id="products">
+            <div class="product-container">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS52Az6MFnC4_6Qt4H-5VODo_sU1N7CYfT1iOeiGhI_mHOsMbl-Um4Y5v7TH04BN5Ac4dM&usqp=CAU"width="300" height="300">
+                <p>Yellow shirt</p>
+            </div>
+        
+            <div class="product-container">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPWutXIJMyijWPvNjOI17pmDY4jkvuw3Ba9g&s" width="300" height="300">
+                <p>White shirt</p>
+            </div>
+            <div class="product-container">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYVKUbr4xy5FI198tKpTXMvhvClrcGDcyVpg&s" width="300" height="300">
+                <p>Genes shirt</p>
+            </div>
+        
+        
+            <div class="product-container">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2dtMzIGui7FTMfFd3FuDTy1mOhe-2JkwEEw&s" width="300" height="300">
+                <p>Green shirt</p>
+            </div>
+        
+            <div class="product-container">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAHkqamlVnH-1gxfQnZg30lxcKhl54y6kJAA&s" width="300" height="300">
+                <p>Black shirt</p>
+            </div>
+            <div class="product-container">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO4F29bT0Eup-7T0qc2QaA8TqfFmfidJTL5w&s" width="300" height="300">
+                <p>Blue shirt</p>
+            </div>
+            <div class="product-container">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9MfQbdbnOR-Blt5lzXqRExjxqjMz3LBtmmw&s" width="300" height="300">
+                <p>Checked shirt</p>
+            </div>
+            <div class="product-container">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmEqdI1hjwSIoKVNBeJs4Kbjp-bO7rBPglew&s" width="300" height="300">
+                <p>Checked shirt</p>
+            </div>
+            <div class="product-container">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlz5TExfdWsjUxPWdmRpgblT-Ng6eL2f0_6w&s" width="300" height="300">
+                <p>White shirt</p>
+            </div>
+            <div class="product-container">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyjcOrsH1FjPbuF1zPYKtDRG5v5jIX-vCSxA&s" width="300" height="300">
+                <p>Checked shirt</p>
+            </div>
+            <div class="product-container">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOe2-UWMRdb_HvJ8gnMTsZC7XXmQ90dsLTiA&s" width="300" height="300">
+                <p>Checked shirt</p>
+            </div>
+            <div class="product-container">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc6Z4nqfvtnHSS-Ssv4s-8GKVQ15pF5JFbhA&s" width="300" height="300">
+                <p>Checked shirt</p>
+            </div>
+        </div>
+    
+        
+        
+
+
+        <!--footer-->
+        <div class="footer">
+            <div class="footer-container">
+                <div class="footer-box-1">
+                    <h2 class="header-text">Nostra</h2>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Tenetur aspernatur dolores officia sunt vero neque ut aut nam ad nobis!.</p>
+                </div>
+                <div class="footer-icon">
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-facebook"></i>
+
+                          
+                </div>
+            </div>
+            <p>@2025 Nostra.com</p>
+        </div>        
+
+    <script src="script2.js"></script>
+    <script src="script.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+</body>
+
+</html>
